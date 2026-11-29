@@ -10,7 +10,7 @@
 <link rel="alternate" hreflang="en-IN" href="https://ashtadeep.in/">
 <link rel="alternate" hreflang="x-default" href="https://ashtadeep.com/">
 <meta name="theme-color" content="#FFFFFF">
-<meta name="color-scheme" content="light">
+<meta name="color-scheme" content="light dark">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -27,9 +27,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/styles.css?v=b8a3b03344">
-<script>document.documentElement.classList.add('js')</script>
-<script src="/site.js?v=152c1db444" defer></script>
+<link rel="stylesheet" href="/styles.css?v=2245ee6a74">
+<script>document.documentElement.classList.add('js');try{if(localStorage.getItem('ashtadeep-theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}</script>
+<script src="/site.js?v=f4a126511a" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -40,6 +40,7 @@
     <nav class="pills" aria-label="Main"><a href="#apps">Apps</a><a href="#vyom">Meet Vyom</a><a href="#promises">Promises</a><a href="#questions">Questions</a></nav>
     <a class="mini-vyom" href="#main" aria-label="Back to the top" title="Back to the top"><img class="vyom" src="/img/vyom-stand.webp" alt="" width="328" height="440"></a>
     <a class="region" href="https://ashtadeep.com/?from=in" hreflang="en" title="Ashtadeep worldwide: ashtadeep.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z"/></svg><span>Global</span></a>
+    <button class="mode" type="button" role="switch" aria-checked="false" aria-label="Dark mode" data-mode><span class="mode-dome" aria-hidden="true"></span></button>
     <details class="menu">
       <summary class="menu-btn" aria-label="Open the menu"><span>Menu</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg></summary>
       <div class="menu-sheet" role="dialog" aria-label="Menu">
@@ -73,15 +74,16 @@
       <p class="hero-note">Three apps are on the way. Nothing to download yet.</p>
       <a class="btn" href="#apps">See the apps</a>
     </div>
-    <ul class="strip"><li><a class="tile" href="#ashtalok"><span class="pic" style="--tone:linear-gradient(180deg, #A6DCFD 0%, #8FD0FA 100%)"><img src="img/ashtalok.webp" alt="" width="720" height="720" loading="lazy" decoding="async"></span>
-          <b>AshtaLok</b><span>In final testing</span></a></li><li><a class="tile" href="#ashtasetu"><span class="pic" style="--tone:linear-gradient(180deg, #FFF5F7 0%, #FCE7EE 100%)"><img src="img/ashtasetu.webp" alt="" width="720" height="720" loading="lazy" decoding="async"></span>
-          <b>AshtaSetu</b><span>In development</span></a></li><li><a class="tile" href="#one"><span class="pic" style="--tone:linear-gradient(180deg, #EEEAFE 0%, #E1D9FD 100%)"><img src="img/one.webp" alt="" width="720" height="720" loading="lazy" decoding="async"></span>
-          <b>Ashtadeep One</b><span>In development</span></a></li><li><a class="tile" href="#promises"><span class="pic"><img src="img/art-hero.webp" alt="" width="1600" height="900" fetchpriority="high"></span>
-          <b>Eight promises</b><span>Every app keeps all eight</span></a></li></ul>
+    <div class="phones" aria-label="AshtaLok, one of our apps, on a phone">
+      <div class="phone side"><img src="img/lok-activity.webp" alt="AshtaLok's recent activity screen, listing each request it decided on" width="720" height="1603" loading="lazy" decoding="async"></div>
+      <div class="phone main"><img src="img/lok-home.webp" alt="AshtaLok's home screen: protection on, Balanced level" width="720" height="1603" fetchpriority="high"></div>
+      <div class="phone side"><img src="img/lok-statistics.webp" alt="AshtaLok's statistics screen, with the week's blocked requests" width="720" height="1603" loading="lazy" decoding="async"></div>
+    </div>
+    <p class="phones-note">Example screens from AshtaLok, in final testing on real phones. Not released yet.</p>
   </section>
   <section class="stories section" id="stories" aria-labelledby="stories-title">
     <div class="wrap">
-      <div class="head reveal"><h2 id="stories-title">Fresh from<br>the studio.</h2></div>
+      <div class="head reveal"><p class="eyebrow">News</p><h2 id="stories-title">Fresh from<br><em>the studio.</em></h2></div>
       <ul class="news"><li class="story reveal"><img src="img/art-stories-one.webp" alt="" width="900" height="640" loading="lazy" decoding="async">
           <div class="text"><span class="tag">Product</span><h3>Ashtadeep One, every tool in one app</h3><p>Fourteen apps for PDFs, documents, spreadsheets, slides, databases and more, in one workspace that works offline. In development.</p>
           <a class="underline arrow" href="#one">Meet Ashtadeep One</a></div></li><li class="story reveal"><img src="img/art-stories-1.webp" alt="" width="900" height="640" loading="lazy" decoding="async">
@@ -95,9 +97,21 @@
           <a class="underline arrow" href="https://ashtadeep.com/?from=in">Visit</a></div></li></ul>
     </div>
   </section>
+  <section class="spot section" id="spotlight" aria-labelledby="spot-title">
+    <div class="wrap spot-grid">
+      <div class="head reveal"><p class="eyebrow">AshtaLok</p><h2 id="spot-title">Ads stop<br><em>at the wall.</em></h2>
+        <p>On your Android phone and in your browser. Decided on your device.</p>
+        <p class="spot-status"><span class="dot" aria-hidden="true"></span>Not released yet. Final testing on real phones.</p>
+        <a class="btn" href="https://ashtalok.ashtadeep.com/">See AshtaLok</a></div>
+      <div class="spot-phones reveal">
+        <div class="phone"><img src="img/lok-home.webp" alt="AshtaLok's home screen" width="720" height="1603" loading="lazy" decoding="async"></div>
+        <div class="phone"><img src="img/lok-statistics.webp" alt="AshtaLok's statistics screen" width="720" height="1603" loading="lazy" decoding="async"></div>
+      </div>
+    </div>
+  </section>
   <section class="apps section" id="apps" aria-labelledby="apps-title">
     <div class="wrap">
-      <div class="head reveal"><h2 id="apps-title">One studio.<br>Three apps.</h2>
+      <div class="head reveal"><p class="eyebrow">Our apps</p><h2 id="apps-title">One studio.<br><em>Three apps.</em></h2>
         <p>A growing family of privacy-first apps. Each one is released only when it is ready, so for now there is nothing to download.</p></div>
       <div class="cards"><article class="app fit-cover reveal" id="ashtalok">
         <div class="art" style="--tone:linear-gradient(180deg, #A6DCFD 0%, #8FD0FA 100%)"><img src="img/ashtalok.webp" alt="The AshtaLok logo: a navy eight-point star around a teal A, over the name, &quot;Ashta&quot; in navy and &quot;Lok&quot; in teal, on a sky-blue panel" width="720" height="720" loading="lazy" decoding="async"></div>
@@ -126,23 +140,24 @@
       <img class="meet-art reveal" src="img/vyom.webp" data-video="img/vyom-meet.mp4,img/vyom-meet.webm" alt="Vyom in his saffron, white and green suit, arms raised, with the tools of Ashtadeep's apps circling above him" width="720" height="966" loading="lazy">
       <div class="meet-text reveal">
         <p class="kicker">Our guardian</p>
-        <h2 id="vyom-title">Meet Vyom.</h2>
+        <h2 id="vyom-title">Meet <em>Vyom.</em></h2>
         <p class="hi" lang="hi">व्योम: the sky.</p>
         <p>Vyom watches over the Ashtadeep family, drawn in the style of the Indian comics many of us grew up reading. Around him circle the tools our apps are made of.</p>
         <p>He stands for the eight promises every Ashtadeep app keeps: yours stays yours, only true claims, and no dark patterns.</p>
         <a class="underline arrow" href="#promises">Our eight promises</a>
+        <p class="say-card"><b>Vyom says</b>Every Ashtadeep app keeps eight promises. I keep count.</p>
       </div>
     </div>
   </section>
   <section class="work section" id="work" aria-labelledby="work-title">
     <div class="wrap">
-      <div class="head reveal"><h2 id="work-title">What we<br>work on.</h2><p>Everyday privacy and real connection, on every device you use.</p></div>
+      <div class="head reveal"><p class="eyebrow">Our work</p><h2 id="work-title">What we<br><em>work on.</em></h2><p>Everyday privacy and real connection, on every device you use.</p></div>
       <ul class="links reveal"><li><a href="#ashtalok"><b>Ad blocking.</b></a></li><li><a href="#ashtalok"><b>Tracker protection.</b></a></li><li><a href="#ashtalok"><b>Encrypted DNS.</b></a></li><li><a href="#ashtalok"><b>Private browsing.</b></a></li><li><a href="#ashtalok"><b>Password vault.</b></a></li><li><a href="#ashtalok"><b>App firewall.</b></a></li><li><a href="#ashtasetu"><b>Dating with intention.</b></a></li><li><a href="#one"><b>PDFs, documents and spreadsheets.</b></a></li><li><a href="#one"><b>Slides, databases and websites.</b></a></li><li><a href="#apps"><b>Every platform.</b></a></li></ul>
     </div>
   </section>
   <section class="promises section" id="promises" aria-labelledby="promises-title">
     <div class="wrap">
-      <div class="head reveal"><h2 id="promises-title">Eight lamps.<br><em>Eight promises.</em></h2><p>Every app we make keeps all eight.</p></div>
+      <div class="head reveal"><p class="eyebrow">Our promises</p><h2 id="promises-title">Eight lamps.<br><em>Eight promises.</em></h2><p>Every app we make keeps all eight.</p></div>
     </div>
     <div class="wrap"><ul class="gallery"><li class="promise" style="--d:2.21s"><span class="lamp-mini" aria-hidden="true"><img class="unlit" src="/img/brand/emblem-mono.webp" alt="" width="360" height="276"><img class="lit" src="/img/brand/emblem.webp" alt="" width="360" height="243"></span><span class="num deva">१</span><h3>Yours stays yours</h3><p>Our apps make their decisions on your device wherever they can, so what you do stays with you.</p></li><li class="promise" style="--d:2.62s"><span class="lamp-mini" aria-hidden="true"><img class="unlit" src="/img/brand/emblem-mono.webp" alt="" width="360" height="276"><img class="lit" src="/img/brand/emblem.webp" alt="" width="360" height="243"></span><span class="num deva">२</span><h3>Only true claims</h3><p>We say what we have tested, and nothing more.</p></li><li class="promise" style="--d:1.83s"><span class="lamp-mini" aria-hidden="true"><img class="unlit" src="/img/brand/emblem-mono.webp" alt="" width="360" height="276"><img class="lit" src="/img/brand/emblem.webp" alt="" width="360" height="243"></span><span class="num deva">३</span><h3>No dark patterns</h3><p>No tricks to keep you scrolling and no traps to keep you paying.</p></li><li class="promise" style="--d:2.24s"><span class="lamp-mini" aria-hidden="true"><img class="unlit" src="/img/brand/emblem-mono.webp" alt="" width="360" height="276"><img class="lit" src="/img/brand/emblem.webp" alt="" width="360" height="243"></span><span class="num deva">४</span><h3>Security first</h3><p>An app ships only after it passes its security checks.</p></li><li class="promise" style="--d:2.65s"><span class="lamp-mini" aria-hidden="true"><img class="unlit" src="/img/brand/emblem-mono.webp" alt="" width="360" height="276"><img class="lit" src="/img/brand/emblem.webp" alt="" width="360" height="243"></span><span class="num deva">५</span><h3>Everywhere you are</h3><p>Phones, tablets, computers and browsers, released one at a time as each one is tested.</p></li><li class="promise" style="--d:1.86s"><span class="lamp-mini" aria-hidden="true"><img class="unlit" src="/img/brand/emblem-mono.webp" alt="" width="360" height="276"><img class="lit" src="/img/brand/emblem.webp" alt="" width="360" height="243"></span><span class="num deva">६</span><h3>Light and fast</h3><p>Small apps that are careful with your battery and your data.</p></li><li class="promise" style="--d:2.27s"><span class="lamp-mini" aria-hidden="true"><img class="unlit" src="/img/brand/emblem-mono.webp" alt="" width="360" height="276"><img class="lit" src="/img/brand/emblem.webp" alt="" width="360" height="243"></span><span class="num deva">७</span><h3>Every culture welcome</h3><p>Made for people of every language, culture and faith.</p></li><li class="promise" style="--d:2.68s"><span class="lamp-mini" aria-hidden="true"><img class="unlit" src="/img/brand/emblem-mono.webp" alt="" width="360" height="276"><img class="lit" src="/img/brand/emblem.webp" alt="" width="360" height="243"></span><span class="num deva">८</span><h3>People over metrics</h3><p>We count lives made easier, not minutes spent in our apps.</p></li></ul></div>
   </section>
@@ -158,7 +173,7 @@
   </section>
   <section class="faq section" id="questions" aria-labelledby="faq-title">
     <div class="wrap faq-grid">
-      <div class="head reveal"><h2 id="faq-title">Questions.</h2></div>
+      <div class="head reveal"><p class="eyebrow">Good to know</p><h2 id="faq-title"><em>Questions.</em></h2></div>
       <div class="qs reveal"><details class="q"><summary>Can I download an app today?</summary><p>Not yet. Nothing on this site is for download or for sale. Each app gets its own site when it is ready, and we say so here the day that changes.</p></details><details class="q"><summary>Does this site track me?</summary><p>No. It sets no cookies, runs no analytics and loads nothing from other companies. It is hosted on GitHub Pages.</p></details><details class="q"><summary>What is Ashtadeep?</summary><p>An independent software studio making privacy-first apps for everyday life: AshtaLok, AshtaSetu and Ashtadeep One.</p></details><details class="q"><summary>What does the name mean?</summary><p>Ashta is eight and deep is lamp, from the Sanskrit. A diya gives light and asks for nothing back, and we keep eight promises, one for each lamp.</p></details><details class="q"><summary>Who is Vyom?</summary><p>Vyom is our guardian, the mascot who watches over the Ashtadeep family. His name means sky.</p></details><details class="q"><summary>Why are there two websites?</summary><p>ashtadeep.com is the site for everyone. ashtadeep.in is the same site for India, in en-IN with Devanagari numerals. The Region button takes you between them.</p></details></div>
     </div>
   </section>

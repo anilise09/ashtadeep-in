@@ -6,6 +6,19 @@
   var motion = !window.matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window;
   if (motion) root.classList.add('motion');
 
+  // The dome switch: light by default, dark when chosen; the choice is kept in this browser only.
+  var modeBtn = document.querySelector('[data-mode]');
+  if (modeBtn) {
+    var sync = function () { modeBtn.setAttribute('aria-checked', root.getAttribute('data-theme') === 'dark' ? 'true' : 'false'); };
+    sync();
+    modeBtn.addEventListener('click', function () {
+      var dark = root.getAttribute('data-theme') !== 'dark';
+      if (dark) root.setAttribute('data-theme', 'dark'); else root.removeAttribute('data-theme');
+      try { localStorage.setItem('ashtadeep-theme', dark ? 'dark' : 'light'); } catch (e) {}
+      sync();
+    });
+  }
+
   // Header: transparent over the hero, white once the page moves.
   var header = document.querySelector('.site-header');
   var ticking = false;
