@@ -655,3 +655,6 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-even
 .area .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 12px; }
 .area .chips i { font: 600 .8125rem/1 var(--font); font-style: normal; padding: 8px 12px; border-radius: 980px; background: var(--mist); color: var(--ink-2); }
 :root[data-theme="dark"] .area a { color: var(--ink); }
+
+/* The amber tag keeps dark text in both themes (ink turns light at night, which left it unreadable) */
+.tag { color: #10182A; }
