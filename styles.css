@@ -499,3 +499,159 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-even
 .say-card b { display: block; margin-bottom: 4px; font: 700 .75rem/1 var(--font); letter-spacing: .1em; text-transform: uppercase; color: #9A4A00; }
 
 .story img { height: auto; }
+
+
+/* ===== 2026-11-29, third pass: the news cards show real brand scenes, not generic ribbons ===== */
+.story > img, .story .sa { width: 100%; aspect-ratio: 16 / 10; }
+.story > img { height: auto; object-fit: cover; }
+.sa { position: relative; overflow: hidden; display: grid; place-items: center; }
+.sa img { max-width: 100%; height: auto; }
+.sa-phone { background: radial-gradient(70% 90% at 50% 0%, #fff, transparent 70%), linear-gradient(180deg, #D6EEFF, #A9D8F7); align-items: end; }
+.sa-phone .phone { width: min(34%, 190px); margin-top: 8%; border-radius: 26px 26px 0 0; padding: 6px 6px 0; box-shadow: 0 -10px 50px -12px rgb(16 24 42 / .55); }
+.sa-phone .phone img { border-radius: 21px 21px 0 0; }
+.sa-name { background: radial-gradient(60% 70% at 50% 40%, #fff, transparent 75%), linear-gradient(160deg, #E3F4FF, #BDE4F6); align-content: center; gap: 14px; }
+.sa-name .m { width: 22%; min-width: 64px; }
+.sa-name .w { width: 58%; }
+.sa-setu { background: radial-gradient(60% 70% at 50% 40%, #fff, transparent 75%), linear-gradient(160deg, #FFEAF0, #F4D3E0); align-content: center; gap: 18px; }
+.sa-setu .m { width: 30%; min-width: 90px; }
+.sa-setu .w { width: 58%; }
+.sa-india { background: radial-gradient(50% 60% at 50% 100%, rgb(255 176 0 / .55), transparent 70%), linear-gradient(170deg, #FFF4DC, #FFD79A); align-content: center; gap: 4px; }
+.sa-india .d { width: clamp(34px, 8%, 56px); }
+.sa-india .deva { font: 800 clamp(2.4rem, 5.4vw, 4.2rem)/1.25 var(--font-deva); color: #10182A; }
+.sa-india .dot-in { padding: 4px 14px; border-radius: 980px; background: #10182A; color: #fff; font: 700 .8125rem/1.5 var(--font); letter-spacing: .04em; }
+:root[data-theme="dark"] .sa-india .deva { color: #10182A; }
+
+/* The closing band: a night stage with one lit diya, in the same family as the Meet Vyom stage */
+.closing { background: radial-gradient(46% 70% at 80% 48%, rgb(255 176 0 / .30), transparent 70%), linear-gradient(160deg, #1B2547, #0A0F1E); box-shadow: 0 40px 80px -40px rgb(16 24 42 / .6); }
+.closing::before { display: none; }
+.closing-lamp { position: absolute; z-index: 1; right: clamp(8%, 12vw, 18%); top: 50%; width: clamp(150px, 26vw, 340px); translate: 0 -55%; filter: drop-shadow(0 0 40px rgb(255 176 0 / .55)); animation: lampglow 5s ease-in-out infinite alternate; }
+.closing-lamp img { width: 100%; height: auto; }
+@keyframes lampglow { from { filter: drop-shadow(0 0 28px rgb(255 176 0 / .4)); } to { filter: drop-shadow(0 0 56px rgb(255 176 0 / .7)); } }
+@media (prefers-reduced-motion: reduce) { .closing-lamp { animation: none; } }
+@media (max-width: 640px) { .closing-lamp { top: 22%; right: 50%; translate: 50% -50%; width: 120px; } .closing { min-height: 460px; } }
+
+.story .sa img { aspect-ratio: auto; object-fit: contain; height: auto; }
+.sa-phone .phone { width: min(44%, 230px); margin-top: 9%; }
+.sa-phone .phone img { width: 100%; }
+
+/* "More on the way": eight lamp slots, one lit (the next app), instead of generic ribbons */
+.more-art { position: relative; display: grid; place-items: center; align-content: center; gap: 18px; background: radial-gradient(60% 70% at 50% 45%, rgb(255 176 0 / .35), transparent 72%), linear-gradient(160deg, #1B2547, #0A0F1E); }
+.more-art .d { width: clamp(70px, 30%, 150px); height: auto; filter: drop-shadow(0 0 26px rgb(255 176 0 / .6)); }
+.more-art .lamps { display: flex; gap: clamp(8px, 2vw, 16px); }
+.more-art .lamps i { width: clamp(10px, 1.6vw, 16px); aspect-ratio: 1; border-radius: 50%; border: 2px dashed rgb(255 255 255 / .35); }
+.more-art .lamps i:nth-child(-n+3) { border: 0; background: var(--amber); box-shadow: 0 0 14px rgb(255 176 0 / .8); }
+.more-art > img { position: static; }
+
+.app .art.more-art { background: radial-gradient(60% 70% at 50% 45%, rgb(255 176 0 / .35), transparent 72%), linear-gradient(160deg, #1B2547, #0A0F1E); align-content: center; }
+.app .more-art img.d { width: clamp(70px, 34%, 140px); height: auto; object-fit: contain; }
+.app .more-art .lamps { order: 2; }
+
+
+/* ===== third pass: Higgsfield-made illustrations ===== */
+/* Hero: a watercolour dawn behind the headline and the phones, fading into the page */
+.hero { position: relative; isolation: isolate; }
+.hero-dawn { position: absolute; inset: 0 0 auto 0; z-index: -1; width: 100%; height: min(130%, 1100px); object-fit: cover; object-position: 50% 78%; opacity: .9; -webkit-mask-image: linear-gradient(#000 62%, transparent); mask-image: linear-gradient(#000 62%, transparent); pointer-events: none; }
+:root[data-theme="dark"] .hero-dawn { opacity: .22; filter: saturate(.7) brightness(.55); }
+@media (max-width: 620px) { .hero-dawn { object-position: 62% 100%; height: 780px; } }
+
+/* AshtaLok spotlight: the wall picture */
+.spot-art { margin: 0; border-radius: var(--radius); overflow: hidden; box-shadow: 0 40px 80px -40px rgb(16 24 42 / .55); }
+.spot-art img { display: block; width: 100%; height: auto; }
+
+/* Promises: eight lamps, one per promise */
+.lamps-banner { margin: clamp(28px, 4vw, 48px) 0; border-radius: var(--radius); overflow: hidden; box-shadow: 0 40px 80px -44px rgb(16 24 42 / .6); }
+.lamps-banner img { display: block; width: 100%; height: auto; aspect-ratio: 21 / 7; object-fit: cover; object-position: 50% 62%; }
+@media (max-width: 700px) { .lamps-banner img { aspect-ratio: 16 / 9; } }
+
+/* Closing: the painted night with one lamp; text sits in the open dark on the left */
+.closing { background: #0A0F1E; }
+.closing-art { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 80% 50%; }
+.closing::after { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, rgb(10 15 30 / .55), transparent 55%), linear-gradient(0deg, rgb(10 15 30 / .5), transparent 45%); pointer-events: none; }
+@media (max-width: 640px) { .closing-art { object-position: 82% 50%; } .closing::after { background: linear-gradient(0deg, rgb(10 15 30 / .85), transparent 70%); } }
+
+/* Dark theme: the light app and promise cards keep their own dark text (colour is inherited, so set it here) */
+:root[data-theme="dark"] .app, :root[data-theme="dark"] .promise { color: var(--ink); }
+
+/* Phone: lamp above, headline below it on the dark foreground */
+@media (max-width: 640px) {
+  .closing { min-height: 600px; }
+  .closing-art { height: 62%; bottom: auto; object-position: 84% 40%; }
+  .closing::after { background: linear-gradient(180deg, transparent 38%, #0A0F1E 62%); }
+}
+
+/* ===== fourth pass: Higgsfield picture for each promise, the "More on the way" card and the India story ===== */
+.promise .pi { display: block; width: 100%; height: auto; aspect-ratio: 5 / 4; object-fit: cover; border-radius: 18px; margin: 0 0 22px; }
+.promise.on .pi { animation: none; }
+.app .art.more-art { padding: 0; background: #0A0F1E; }
+.app .more-art img.hf { width: 100%; height: 100%; object-fit: cover; object-position: 50% 70%; }
+.sa-india { display: block; background: #FFD79A; }
+.sa-india .bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%; }
+.story .sa-india .bg { aspect-ratio: auto; object-fit: cover; height: 100%; }
+.sa-india .deva { position: absolute; left: 0; right: 0; top: 8%; text-align: center; font: 800 clamp(2.2rem, 5vw, 3.8rem)/1.25 var(--font-deva); color: #10182A; text-shadow: 0 2px 18px rgb(255 255 255 / .55); }
+.sa-india .dot-in { position: absolute; left: 50%; top: 40%; translate: -50% 0; }
+
+
+/* ===== fifth pass (owner, 2026-11-29: a professional software site, not fantasy). Vyom is off the page, painted art is out ===== */
+.promise .pi { display: grid; place-items: center; width: 56px; height: 56px; aspect-ratio: auto; border-radius: 16px; margin: 0 0 26px; background: #FFF1CC; color: #9A4A00; }
+:root[data-theme="dark"] .promise .pi { background: #FFF1CC; color: #9A4A00; }
+.hero-dawn, .lamps-banner { display: none; }
+.closing { min-height: 0; }
+.closing::after { display: none; }
+@media (max-width: 640px) { .closing { min-height: 0; } }
+.to-top { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; justify-content: space-between; padding: 22px 0; border-bottom: 1px solid var(--line); margin-bottom: 28px; }
+.to-top p { margin: 0; color: var(--ink-2); }
+.to-top .fly { display: inline-flex; align-items: center; padding: 10px 18px; border-radius: 980px; font-weight: 600; }
+
+/* "More on the way": the family of apps, with the next slot open */
+.app .art.more-art { display: flex; flex-wrap: wrap; align-content: center; justify-content: center; gap: clamp(10px, 2vw, 18px); padding: 28px; background: linear-gradient(160deg, #1B2547, #0A0F1E); }
+.more-art .tile { display: grid; place-items: center; width: clamp(64px, 22%, 96px); aspect-ratio: 1; border-radius: 22%; background: #fff; overflow: hidden; box-shadow: 0 10px 30px -12px rgb(0 0 0 / .6); }
+.more-art .tile img { width: 70%; height: auto; aspect-ratio: auto; object-fit: contain; }
+.more-art .tile.next { background: none; border: 2px dashed rgb(255 255 255 / .4); color: rgb(255 255 255 / .7); font: 300 2rem/1 var(--font); box-shadow: none; }
+
+/* India story: the script and the numerals, as the site shows them */
+.sa-india { display: grid; place-items: center; align-content: center; gap: 10px; background: linear-gradient(160deg, #1B2547, #0A0F1E); }
+.sa-india .deva { position: static; font: 800 clamp(2.4rem, 5.4vw, 4rem)/1.25 var(--font-deva); color: var(--amber); text-shadow: none; }
+.sa-india .nums { color: #C9D0E4; font: 600 clamp(1rem, 1.8vw, 1.25rem)/1.2 var(--font-deva); letter-spacing: .14em; }
+.sa-india .dot-in { position: static; translate: none; margin-top: 4px; background: #fff; color: #10182A; }
+:root[data-theme="dark"] .sa-india .deva { color: var(--amber); }
+.closing { background: radial-gradient(50% 90% at 85% 50%, rgb(255 176 0 / .22), transparent 70%), linear-gradient(160deg, #1B2547, #0A0F1E); }
+.app .art.more-art { gap: 10px; padding: 20px; }
+.more-art .tile { width: clamp(52px, 19%, 84px); }
+.spot-panel { display: flex; justify-content: center; align-items: flex-start; gap: clamp(14px, 2.4vw, 28px); height: clamp(380px, 46vw, 560px); padding: clamp(24px, 4vw, 44px) 0 0; overflow: hidden; background: radial-gradient(70% 80% at 50% 0%, #fff, transparent 70%), linear-gradient(180deg, #D6EEFF, #A9D8F7); }
+.spot-panel .phone { width: clamp(150px, 19vw, 240px); height: max-content; border-radius: 28px 28px 0 0; }
+.spot-panel .phone + .phone { margin-top: clamp(28px, 5vw, 64px); }
+.spot-panel .phone img { height: auto; }
+
+/* Technology illustrations for the promises (flat, isometric, brand colours) */
+.promise .pic { display: block; width: 100%; height: auto; aspect-ratio: 5 / 4; object-fit: cover; border-radius: 18px; margin: 0 0 22px; background: #FBF7F1; }
+
+/* The closing band sits on the page's own grey, and shows the three apps on its right */
+.closing-wrap { background: var(--mist); padding: 0 var(--frame) var(--frame); }
+.closing-wrap .closing { margin: 0; align-items: center; justify-content: space-between; gap: 40px; padding-right: clamp(24px, 6vw, 96px); }
+.closing-wrap .closing-text { width: auto; flex: 1 1 auto; }
+.closing-apps { position: relative; z-index: 2; display: flex; gap: clamp(14px, 2vw, 28px); flex: none; }
+.ctile { display: grid; justify-items: center; gap: 12px; color: #fff; text-decoration: none; font-weight: 600; font-size: .9375rem; }
+.ctile img { width: clamp(84px, 9vw, 124px); height: auto; aspect-ratio: 1; padding: 18px; border-radius: 26px; background: #fff; object-fit: contain; box-shadow: 0 18px 40px -16px rgb(0 0 0 / .7), 0 0 60px -10px rgb(255 176 0 / .35); transition: transform 160ms ease; }
+.ctile:hover img { transform: translateY(-4px); }
+@media (max-width: 900px) { .closing-wrap .closing { flex-direction: column; align-items: flex-start; padding: 0; } .closing-apps { padding: 0 clamp(24px, 4vw, 56px) clamp(24px, 4vw, 56px); } .ctile img { width: 72px; padding: 14px; border-radius: 20px; } }
+
+/* Closing band: one sentence of what to expect, and two ways on */
+.closing-sub { display: block; max-width: 46ch; margin: 0 0 26px; color: #C9D0E4; font-size: 1.0625rem; line-height: 1.55; }
+.closing-text nav { gap: 12px; }
+.closing-text .cbtn { display: inline-flex; align-items: center; min-height: 46px; padding: 0 22px; border-radius: 980px; background: var(--amber); color: #10182A; font-weight: 700; text-decoration: none; }
+.closing-text .cbtn:hover { background: #FFC233; }
+.closing-text .cbtn.ghost { background: transparent; color: #fff; box-shadow: inset 0 0 0 1.5px rgb(255 255 255 / .5); }
+.closing-text .cbtn.ghost:hover { background: rgb(255 255 255 / .1); }
+
+/* What we work on: six areas, each with a picture, what it is and its parts */
+.areas { list-style: none; margin: clamp(36px, 4vw, 56px) 0 0; padding: 0; display: grid; gap: clamp(16px, 2vw, 24px); grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); }
+.area a { display: flex; flex-direction: column; height: 100%; border-radius: var(--radius); overflow: hidden; background: var(--card); box-shadow: var(--shadow); text-decoration: none; color: var(--ink); transition: transform 200ms var(--ease-out), box-shadow 200ms ease; }
+.area a:hover { transform: translateY(-4px); }
+.area .pic { display: block; width: 100%; height: auto; aspect-ratio: 5 / 4; object-fit: cover; background: #FBF7F1; }
+.area .body { display: flex; flex-direction: column; gap: 8px; padding: 22px 26px 28px; flex: 1; }
+.area .from { font: 700 .75rem/1 var(--font); letter-spacing: .1em; text-transform: uppercase; color: var(--eyebrow); }
+.area h3 { margin: 2px 0 0; font: 500 1.625rem/1.12 var(--serif); letter-spacing: -.01em; }
+.area p { margin: 0; color: var(--ink-2); }
+.area .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 12px; }
+.area .chips i { font: 600 .8125rem/1 var(--font); font-style: normal; padding: 8px 12px; border-radius: 980px; background: var(--mist); color: var(--ink-2); }
+:root[data-theme="dark"] .area a { color: var(--ink); }
