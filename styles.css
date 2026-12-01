@@ -658,3 +658,6 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-even
 
 /* The amber tag keeps dark text in both themes (ink turns light at night, which left it unreadable) */
 .tag { color: #10182A; }
+
+/* Light theme: the footer "Vyom is on guard" label was 3.08:1; darker ember reaches 5.9:1 (dark keeps its own) */
+:root:not([data-theme="dark"]) .guard .say .kicker { color: #b53a0e; }
