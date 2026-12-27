@@ -1,0 +1,5 @@
+:HL["/_next/static/chunks/1nplkd9h5fmnf.css","style"]
+:HL["/img/vyom-stand.webp","image"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
+0:{"b":"eFUxkAutlokNHRqe_7Dd4","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
