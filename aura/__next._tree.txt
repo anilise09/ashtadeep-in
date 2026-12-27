@@ -1,4 +1,4 @@
-:HL["/_next/static/chunks/1rcxo5s_-gq8v.css","style"]
+:HL["/_next/static/chunks/30d5551ecztnd.css","style"]
 :HL["/_next/static/media/figtree_latin-s.p.08sr_7r2rzxl4.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/newsreader_latin-s.p.0rbocftmutivq.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/chunks/23iy4744izj6t.css","style"]
@@ -7,4 +7,4 @@
 :HL["/img/vyom-stand.webp","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"aura","h":64,"c":"$Q2"}]]
-0:{"b":"Dye1MClD2eBRslBW1TzhC","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"n7lgxoS7XRpcj6phyZ6mP","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
