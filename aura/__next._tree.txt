@@ -1,10 +1,1 @@
-:HL["/_next/static/chunks/3p7jc14bt213q.css","style"]
-:HL["/_next/static/media/figtree_latin-s.p.08sr_7r2rzxl4.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/_next/static/media/newsreader_latin-s.p.0rbocftmutivq.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/_next/static/chunks/23iy4744izj6t.css","style"]
-:HL["/aura/aura-symbol.svg","image"]
-:HL["/aura/riff.webp","image",{"fetchPriority":"high"}]
-:HL["/img/vyom-stand.webp","image"]
-2:[["children",{"s":"__PAGE__","h":160}]]
-1:[["children",{"s":"aura","h":64,"c":"$Q2"}]]
-0:{"b":"azdMUqPLE0VbyYLdKDJ0S","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+m«ëŠ.·ö®­¯ç{m­ç­ÆÓh²ç!~)^¢·b­ç-¢¼
