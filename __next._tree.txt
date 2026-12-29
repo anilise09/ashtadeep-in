@@ -1,4 +1,4 @@
-:HL["/_next/static/chunks/0wabsmcpuwzot.css","style"]
+:HL["/_next/static/chunks/1v3dr55r8ww8w.css","style"]
 :HL["/_next/static/media/figtree_latin-s.p.08sr_7r2rzxl4.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/newsreader_latin-s.p.0rbocftmutivq.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/img/ashtalok-mark.webp","image"]
@@ -10,7 +10,6 @@
 :HL["/img/one-wordmark.webp","image"]
 :HL["/aura/aura-family-approved-night.svg","image"]
 :HL["/aura/aura-family-approved.svg","image"]
-:HL["/img/vyom-stand.webp","image"]
 :HL["/aura/aura-symbol.svg","image"]
 1:[["children",{"s":"__PAGE__","h":128}]]
-0:{"b":"RdCS82FQkod6p3zlqDWjS","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"7HYfhGCiicsYYMywSgO7I","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
