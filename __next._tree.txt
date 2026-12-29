@@ -1,13 +1,15 @@
-:HL["/_next/static/chunks/1g08a_q7esj66.css","style"]
+:HL["/_next/static/chunks/1_lbt2sum6nes.css","style"]
 :HL["/_next/static/media/figtree_latin-s.p.08sr_7r2rzxl4.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/newsreader_latin-s.p.0rbocftmutivq.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/img/lok-rook.webp","image"]
+:HL["/img/ashtalok-mark.webp","image"]
 :HL["/img/ashtalok-wordmark-night.webp","image"]
 :HL["/img/ashtalok-wordmark.webp","image"]
 :HL["/img/setu-wave.webp","image"]
 :HL["/img/setu-wordmark-night.webp","image"]
 :HL["/img/setu-wordmark.webp","image"]
 :HL["/img/one-ekam.webp","image"]
+:HL["/img/one-symbol.svg","image"]
 :HL["/img/one-wordmark.webp","image"]
 :HL["/aura/riff.webp","image"]
 :HL["/aura/aura-wordmark-night.svg","image"]
@@ -15,4 +17,4 @@
 :HL["/img/vyom-stand.webp","image"]
 :HL["/aura/aura-symbol.svg","image"]
 1:[["children",{"s":"__PAGE__","h":128}]]
-0:{"b":"Dct-_8Lp8hgPl6WOgy_U4","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"eAXew6bCXubjsvAFi01cp","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
