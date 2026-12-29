@@ -1,0 +1,164 @@
+{
+  "rook-idle": {
+    "src": "/mascots/rook-idle.webp",
+    "poster": "/mascots/rook-idle-still.webp",
+    "frames": 52,
+    "width": 400,
+    "height": 540,
+    "bytes": 1463510,
+    "sha256": "1f237e3ceb301d43437b2ee91bcd985ca2bae0032258938a597a45f09036f870",
+    "video": {
+      "src": "/mascots/rook-idle.webm",
+      "bytes": 239290,
+      "sha256": "776ec0a4559c14b71b0f9f0545e3ad0369a756299e6f955dd4df8e57e1dcfbfe",
+      "duration": 3.467,
+      "fps": "15/1",
+      "alpha": true,
+      "audio": false
+    }
+  },
+  "rook-wave": {
+    "src": "/mascots/rook-wave.webp",
+    "poster": "/mascots/rook-wave-still.webp",
+    "frames": 60,
+    "width": 400,
+    "height": 540,
+    "bytes": 1641436,
+    "sha256": "05f7022cc78e1a6e13b0d376a69848026414a128359ab67813feef0dbb00ff41",
+    "video": {
+      "src": "/mascots/rook-wave.webm",
+      "bytes": 210096,
+      "sha256": "0d9e28c1ce03829f7030832551de249b11300e72ea5d6fe393df446dd7943ecf",
+      "duration": 4.0,
+      "fps": "15/1",
+      "alpha": true,
+      "audio": false
+    }
+  },
+  "setu-idle": {
+    "src": "/mascots/setu-idle.webp",
+    "poster": "/mascots/setu-idle-still.webp",
+    "frames": 90,
+    "width": 630,
+    "height": 540,
+    "bytes": 2877974,
+    "sha256": "38f4af70ef26d4842f46ac6924610b0770cf660680e32bb6fcafcf95f5264c1b",
+    "video": {
+      "src": "/mascots/setu-idle.webm",
+      "bytes": 815915,
+      "sha256": "529992c33fe1556c3328d1d458fef722f8c717ed7954f877b30905a1c55dc349",
+      "duration": 6.0,
+      "fps": "15/1",
+      "alpha": true,
+      "audio": false
+    }
+  },
+  "ekam-idle": {
+    "src": "/mascots/ekam-idle.webp",
+    "poster": "/mascots/ekam-idle-still.webp",
+    "frames": 50,
+    "width": 400,
+    "height": 540,
+    "bytes": 2400954,
+    "sha256": "c531f374edfe1f3654ba2a74c37f0f19cccae88d369dd72b0844bd2895c7639d",
+    "video": {
+      "src": "/mascots/ekam-idle.webm",
+      "bytes": 295110,
+      "sha256": "4db7d86e3b6364e3931f10d0531ff6b572c36b68d2324c56bca952918265a907",
+      "duration": 3.334,
+      "fps": "15/1",
+      "alpha": true,
+      "audio": false
+    }
+  },
+  "vyom-idle": {
+    "src": "/mascots/vyom-idle.webp",
+    "poster": "/mascots/vyom-idle-still.webp",
+    "frames": 50,
+    "width": 400,
+    "height": 540,
+    "bytes": 1833186,
+    "sha256": "79d441dd6b87f4ebe0998b3a595061634b1c5901cdb54a1cde62d36515abe4c4",
+    "video": {
+      "src": "/mascots/vyom-idle.webm",
+      "bytes": 533731,
+      "sha256": "32559791a1f145b31da081869d7f4c48c81dfb273bb7e9b127dea52886535eef",
+      "duration": 5.0,
+      "fps": "10/1",
+      "alpha": true,
+      "audio": false
+    }
+  },
+  "riff-idle": {
+    "src": "/mascots/riff-idle.webp",
+    "poster": "/mascots/riff-idle-still.webp",
+    "frames": 415,
+    "width": 360,
+    "height": 540,
+    "bytes": 12011284,
+    "sha256": "831384e8d7a8bf77eb82b495b2380645e284754fec7c183f33b02341a1701fc6",
+    "video": {
+      "src": "/mascots/riff-idle.webm",
+      "bytes": 3810829,
+      "sha256": "cf352a0b6f9ef55817ffdf683aec217021bb1d9fa4d4d5a63691ff5375645bbe",
+      "duration": 27.667,
+      "fps": "15/1",
+      "alpha": true,
+      "audio": false
+    }
+  },
+  "riff-wave": {
+    "src": "/mascots/riff-wave.webp",
+    "poster": "/mascots/riff-wave-still.webp",
+    "frames": 61,
+    "width": 360,
+    "height": 540,
+    "bytes": 1818838,
+    "sha256": "f80f8a57e39d1457375a1527514acf09c6aa11fac05074b991ed8454cc5259cd",
+    "video": {
+      "src": "/mascots/riff-wave.webm",
+      "bytes": 473905,
+      "sha256": "36ae43e68bfc58d710436ed755f5b73fe4884eef0fc08ccd9fc7df94e14f1d4e",
+      "duration": 4.067,
+      "fps": "15/1",
+      "alpha": true,
+      "audio": false
+    }
+  },
+  "setu-wave": {
+    "src": "/mascots/setu-wave.webp",
+    "poster": "/mascots/setu-wave-still.webp",
+    "frames": 108,
+    "width": 630,
+    "height": 540,
+    "bytes": 3878056,
+    "sha256": "0b9a8b92e08acdd86256455f9085f5f22065b934d0fc055e240eb8a3db7b36c4",
+    "video": {
+      "src": "/mascots/setu-wave.webm",
+      "bytes": 1303338,
+      "sha256": "a5d969abd65831e2d3cae8abe975427ca821e4396b93078828f3866849439d52",
+      "duration": 7.2,
+      "fps": "15/1",
+      "alpha": true,
+      "audio": false
+    }
+  },
+  "ekam-wave": {
+    "src": "/mascots/ekam-wave.webp",
+    "poster": "/mascots/ekam-wave-still.webp",
+    "frames": 108,
+    "width": 400,
+    "height": 540,
+    "bytes": 3318758,
+    "sha256": "a7657a037090204d5421baccbefe4b58408818d431373b85e03dc80beb2ab25b",
+    "video": {
+      "src": "/mascots/ekam-wave.webm",
+      "bytes": 1119789,
+      "sha256": "01ff83b2c12aa7cc6fdb3984019f359012c09fbbe7ec398686bc41089ecf3883",
+      "duration": 7.2,
+      "fps": "15/1",
+      "alpha": true,
+      "audio": false
+    }
+  }
+}
