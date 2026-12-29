@@ -1,4 +1,4 @@
-:HL["/_next/static/chunks/1v3dr55r8ww8w.css","style"]
+:HL["/_next/static/chunks/3mn-mf3tsv-dt.css","style"]
 :HL["/_next/static/media/figtree_latin-s.p.08sr_7r2rzxl4.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/newsreader_latin-s.p.0rbocftmutivq.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/img/ashtalok-mark.webp","image"]
@@ -12,4 +12,4 @@
 :HL["/aura/aura-family-approved.svg","image"]
 :HL["/aura/aura-symbol.svg","image"]
 1:[["children",{"s":"__PAGE__","h":128}]]
-0:{"b":"6cJeek8xM4Vgk_0ypO1mL","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"DWVi2pmNiEBVREPkH8urR","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
