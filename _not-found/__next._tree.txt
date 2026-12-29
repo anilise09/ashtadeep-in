@@ -1,5 +1,5 @@
-:HL["/_next/static/chunks/2wgmnv9572op1.css","style"]
+:HL["/_next/static/chunks/1ylw0dq-yhqwn.css","style"]
 :HL["/img/vyom-stand.webp","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
-0:{"b":"KlLF5WfD8S3URNvtyURzc","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"--9bWmtJHjhJO5HkSGJKy","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
