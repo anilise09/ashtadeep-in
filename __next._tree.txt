@@ -1,4 +1,4 @@
-:HL["/_next/static/chunks/0kadb184m0ye9.css","style"]
+:HL["/_next/static/chunks/2lec4dym51pos.css","style"]
 :HL["/_next/static/media/figtree_latin-s.p.08sr_7r2rzxl4.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/newsreader_latin-s.p.0rbocftmutivq.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/img/lok-home.webp","image"]
@@ -16,4 +16,4 @@
 :HL["/img/setu-wordmark.webp","image"]
 :HL["/img/one-wordmark.webp","image"]
 1:[["children",{"s":"__PAGE__","h":128}]]
-0:{"b":"1aja3ysQT2e1Htia2Nis4","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"4WXMsC-EeuXycOf6J0ILM","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
