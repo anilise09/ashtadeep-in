@@ -1,4 +1,4 @@
-:HL["/_next/static/chunks/19sspkd5iaq31.css","style"]
+:HL["/_next/static/chunks/3d6w805u8jpl9.css","style"]
 :HL["/_next/static/media/figtree_latin-s.p.08sr_7r2rzxl4.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/newsreader_latin-s.p.0rbocftmutivq.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/img/ashtalok-mark.webp","image"]
